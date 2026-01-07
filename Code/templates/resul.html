@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body { font-family: Arial; background: #f9f9f9; }
+        .box {
+            width: 60%;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .result {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+<div class="box">
+    <h2>Paraphrase Result</h2>
+
+    <p><b>Sentence 1:</b> {{ sentence1 }}</p>
+    <p><b>Sentence 2:</b> {{ sentence2 }}</p>
+    <p><b>Method:</b> {{ method }}</p>
+
+    <hr>
+
+    <p class="result">Result: {{ label }}</p>
+    <p>Probability Score: {{ probability }}</p>
+
+    <br>
+    <a href="/">Check another</a>
+</div>
+</body>
+</html>
